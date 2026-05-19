@@ -1,0 +1,59 @@
+{
+	"name": "pi-fetch-tools",
+	"version": "0.0.1-local",
+	"private": true,
+	"type": "module",
+	"description": "Exa-backed web search, code search, and bounded page/GitHub content fetching for Pi.",
+	"license": "MIT",
+	"author": "Magi Metal",
+	"repository": {
+		"type": "git",
+		"url": "git@github.com:magimetal/pi-fetch-tools.git"
+	},
+	"homepage": "https://github.com/magimetal/pi-fetch-tools",
+	"bugs": {
+		"url": "https://github.com/magimetal/pi-fetch-tools/issues"
+	},
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"pi-coding-agent",
+		"exa",
+		"web-search",
+		"code-search",
+		"fetch-content",
+		"github"
+	],
+	"engines": {
+		"node": ">=20.0.0"
+	},
+	"files": [
+		"extensions",
+		"README.md",
+		"LICENSE",
+		"CHANGELOG.md"
+	],
+	"scripts": {
+		"typecheck": "tsc --noEmit",
+		"test": "vitest --run",
+		"check": "npm run typecheck && npm test"
+	},
+	"pi": {
+		"extensions": [
+			"./extensions/fetch-tools.ts"
+		]
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*",
+		"@earendil-works/pi-tui": "*",
+		"typebox": "^1.0.0"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-coding-agent": "0.74.0",
+		"@earendil-works/pi-tui": "0.74.0",
+		"@types/node": "25.6.0",
+		"typebox": "1.1.31",
+		"typescript": "6.0.3",
+		"vitest": "4.1.0"
+	}
+}

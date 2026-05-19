@@ -32,18 +32,9 @@ This package registers three tools:
 - `code_search` — Exa-backed research helper. Runs Exa search for code-oriented sources, then may fetch top result pages for extra context.
 - `fetch_content` — readable extraction for normal web pages plus GitHub clone/API fallback.
 
-## Boundary
+## Scope
 
-Package stays intentionally small: Exa search plus page and GitHub fetching only.
-
-Not included:
-
-- Perplexity
-- Gemini
-- PDF extraction
-- YouTube or local video extraction
-- Chrome cookie flows
-- curator flows
+Package stays intentionally small and focused on the supported runtime tools: Exa search, code-oriented search, readable page extraction, and GitHub content fetching.
 
 ## Tool examples
 
@@ -106,11 +97,6 @@ npm pack --dry-run --json
 
 Expected package contents include `extensions/`, `README.md`, `LICENSE`, and `CHANGELOG.md`. Root TypeScript sources and build output are not packaged.
 
-## Provenance
+## License
 
-This package is a bounded local derivative of source package `pi-web-access`:
-
-- Source repo: `https://github.com/nicobailon/pi-web-access`
-- Local source read during implementation: `/Users/magimetal/Dev/_third-party/pi-web-access`
-
-Substantial logic for Exa access, page extraction, GitHub clone/API fallback, and RSC extraction was adapted from that MIT-licensed source. See `LICENSE` for retained notice.
+MIT. See `LICENSE` for the retained upstream copyright notice.

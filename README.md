@@ -99,4 +99,4 @@ Expected package contents include `extensions/`, `README.md`, `LICENSE`, and `CH
 
 ## License
 
-MIT. See `LICENSE` for the retained upstream copyright notice.
+MIT. See `LICENSE` for retained upstream and Magi Metal copyright notices.
